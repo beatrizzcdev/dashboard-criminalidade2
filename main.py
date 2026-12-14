@@ -42,7 +42,7 @@ datasets = {
 
 def menu_estatisticas(datasets):
     while True:
-        print("\n===== Menu de Estatísticas =====")
+        print("===== Menu de Estatísticas =====")
         print("1 - Homicídios de jovens")
         print("2 - Homicídios de mulheres")
         print("3 - Homicídios por armas de fogo")
@@ -65,41 +65,41 @@ def menu_estatisticas(datasets):
             print("Opção inválida.")
             continue
 
-        print("\n===== Resultados Estatísticos =====")
+        print("===== Resultados Estatísticos =====")
         print("Quantidade de registros:", quantidade_registros(dados))
         print("Soma dos valores:", calcular_soma(dados))
         print("Média:", calcular_media(dados))
         print("Maior valor:", calcular_maximo(dados))
         print("Menor valor:", calcular_minimo(dados))
 
-        print("\nquantidade por região:")
+        print("quantidade por região:")
         print(contar_por_categoria(dados))
 
-        print("\npercentual de registros por região:")
+        print("percentual de registros por região:")
         print(calcular_percentual(dados))
 
-        print("\n10 maiores valores:")
+        print("10 maiores valores:")
         for registro in top_maiores(dados):
             print(registro)
 
-        print("\n10 menores valores:")
+        print("10 menores valores:")
         for registro in top_menores(dados):
             print(registro)
 
         evolucao = calculo_anual(dados)
 
-        print("\ntotal por ano:")
+        print("total por ano:")
         print(evolucao)
 
-        print("\ndiferença entre períodos:")
+        print("diferença entre períodos:")
         print(compara_periodos(evolucao))
 
-        print("\nvariação percentual:")
+        print("variação percentual:")
         print(variacao(evolucao))
 
 def menu_principal():
     while True:
-        print("\n===== Dashboard de Criminalidade =====")
+        print("===== Dashboard de Criminalidade =====")
         print("1 - Consultas")
         print("2 - Estatísticas")
         print("3 - Relatório")
